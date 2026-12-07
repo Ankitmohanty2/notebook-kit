@@ -1,0 +1,8 @@
+{
+  "upgradedAt": "2026-12-07T16:03:00+05:30",
+  "totalTools": 546,
+  "previousThinUi": 147,
+  "stubLoopsRemaining": 0,
+  "note": "All 147 formerly thin tools now have dedicated generators, calculators, audio/video UI, social canvas makers, or per-slug image resolve configs.",
+  "tests": "643 vitest + registry UI smoke"
+}

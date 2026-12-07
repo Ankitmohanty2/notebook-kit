@@ -1,0 +1,14 @@
+{
+  "jellyRoot": "D:\\my github project\\jellykitsite.github.io-main",
+  "generatedAt": "2026-12-07T16:50:39.165Z",
+  "jellyToolDirs": 548,
+  "catalogueSlugs": 546,
+  "loaderEntries": 546,
+  "onlyOnJellyExport": [
+    "latex-editor",
+    "scientific-calculator-pro"
+  ],
+  "onlyInCatalogueNotJellyFolders": [],
+  "catalogueToolsMissingLoader": [],
+  "loadersForMissingJellyFolder": []
+}

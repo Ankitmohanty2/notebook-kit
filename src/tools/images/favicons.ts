@@ -1,0 +1,1 @@
+export const FAVICON_SIZES = [16, 32, 48, 64, 128, 180, 192, 256] as const;

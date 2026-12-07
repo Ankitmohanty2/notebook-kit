@@ -1,0 +1,917 @@
+[
+  {
+    "slug": "ascii-table",
+    "cat": "developer",
+    "desc": "All 128 ASCII characters with decimal, hex, octal and binary"
+  },
+  {
+    "slug": "audio-converter",
+    "cat": "media",
+    "desc": "Convert MP3, M4A, Ogg, FLAC or video audio to WAV (16/24/32-bit, any sample rate)"
+  },
+  {
+    "slug": "audio-fade",
+    "cat": "media",
+    "desc": "Add smooth fades to a clip"
+  },
+  {
+    "slug": "audio-inspector",
+    "cat": "media",
+    "desc": "Format, duration, sample rate, tags and waveform"
+  },
+  {
+    "slug": "audio-joiner",
+    "cat": "media",
+    "desc": "Merge several audio files into one, with gaps or crossfades"
+  },
+  {
+    "slug": "audio-pitch",
+    "cat": "media",
+    "desc": "Shift pitch up or down in semitones, keeping the length"
+  },
+  {
+    "slug": "audio-spectrogram",
+    "cat": "media",
+    "desc": "See frequencies over time; find the dominant pitch"
+  },
+  {
+    "slug": "audio-speed",
+    "cat": "media",
+    "desc": "Speed up or slow down audio (pitch follows, like a tape)"
+  },
+  {
+    "slug": "audio-tempo",
+    "cat": "media",
+    "desc": "Faster or slower audio without the chipmunk effect"
+  },
+  {
+    "slug": "audio-trimmer",
+    "cat": "media",
+    "desc": "Cut a section of audio and save it as WAV"
+  },
+  {
+    "slug": "audio-volume",
+    "cat": "media",
+    "desc": "Make audio louder or quieter, with fades"
+  },
+  {
+    "slug": "audio-waveform",
+    "cat": "media",
+    "desc": "Render a waveform image for any audio file"
+  },
+  {
+    "slug": "axios-generator",
+    "cat": "developer",
+    "desc": "Axios request code for any request"
+  },
+  {
+    "slug": "background-generator",
+    "cat": "design",
+    "desc": "Wallpapers: mesh, gradients, noise and patterns at any size"
+  },
+  {
+    "slug": "batch-images",
+    "cat": "files",
+    "desc": "Resize, convert and compress many images to a ZIP"
+  },
+  {
+    "slug": "batch-rename",
+    "cat": "files",
+    "desc": "Rename many files with patterns, then download as ZIP"
+  },
+  {
+    "slug": "bill-generator",
+    "cat": "business",
+    "desc": "A quick bill for a customer"
+  },
+  {
+    "slug": "binaural-beats",
+    "cat": "media",
+    "desc": "Slightly different tones in each ear (headphones)"
+  },
+  {
+    "slug": "border-radius",
+    "cat": "design",
+    "desc": "Per-corner border-radius CSS"
+  },
+  {
+    "slug": "break-even-calculator",
+    "cat": "business",
+    "desc": "Units and revenue needed to cover costs"
+  },
+  {
+    "slug": "browser-info",
+    "cat": "developer",
+    "desc": "Screen, features and capabilities of this browser"
+  },
+  {
+    "slug": "caption-formatter",
+    "cat": "social",
+    "desc": "Instagram-safe line breaks and tidy hashtags"
+  },
+  {
+    "slug": "chmod-calculator",
+    "cat": "developer",
+    "desc": "Unix permissions: checkboxes, octal, symbolic and umask"
+  },
+  {
+    "slug": "cidr-splitter",
+    "cat": "developer",
+    "desc": "Divide a network into equal smaller subnets"
+  },
+  {
+    "slug": "clamp-generator",
+    "cat": "design",
+    "desc": "Fluid font sizes and spacing between two viewport widths"
+  },
+  {
+    "slug": "code-to-image",
+    "cat": "developer",
+    "desc": "Beautiful highlighted code screenshots for slides and posts"
+  },
+  {
+    "slug": "color-blindness-simulator",
+    "cat": "design",
+    "desc": "See images and palettes as people with color vision deficiencies do"
+  },
+  {
+    "slug": "color-tools",
+    "cat": "design",
+    "desc": "Pick and convert HEX, RGB, HSL, HSV and OKLCH"
+  },
+  {
+    "slug": "commission-calculator",
+    "cat": "business",
+    "desc": "Sales commission and total earnings"
+  },
+  {
+    "slug": "contrast-checker",
+    "cat": "design",
+    "desc": "WCAG 2 contrast ratio for text and UI"
+  },
+  {
+    "slug": "conventional-commit",
+    "cat": "developer",
+    "desc": "Well-formed commit messages with type, scope and breaking changes"
+  },
+  {
+    "slug": "conversion-rate",
+    "cat": "business",
+    "desc": "Conversions as a share of visitors"
+  },
+  {
+    "slug": "cpc-calculator",
+    "cat": "business",
+    "desc": "Cost per click"
+  },
+  {
+    "slug": "cpm-calculator",
+    "cat": "business",
+    "desc": "Cost per thousand impressions"
+  },
+  {
+    "slug": "credit-note",
+    "cat": "business",
+    "desc": "Credit notes for refunds and invoice corrections"
+  },
+  {
+    "slug": "cron-helper",
+    "cat": "developer",
+    "desc": "Explain cron schedules and preview next runs"
+  },
+  {
+    "slug": "css-blob-generator",
+    "cat": "design",
+    "desc": "Organic blob shapes with pure border-radius"
+  },
+  {
+    "slug": "css-button-generator",
+    "cat": "design",
+    "desc": "Solid, outline, soft and neo-brutal buttons with hover states"
+  },
+  {
+    "slug": "css-noise-generator",
+    "cat": "design",
+    "desc": "Grain texture as a tiny inline SVG"
+  },
+  {
+    "slug": "css-pattern-generator",
+    "cat": "design",
+    "desc": "Patterns you can copy as pure CSS backgrounds"
+  },
+  {
+    "slug": "css-playground",
+    "cat": "developer",
+    "desc": "Try CSS against live HTML"
+  },
+  {
+    "slug": "css-shadow",
+    "cat": "design",
+    "desc": "Layered CSS box-shadows with live preview"
+  },
+  {
+    "slug": "csv-to-sql",
+    "cat": "developer",
+    "desc": "INSERT statements (and CREATE TABLE) from CSV"
+  },
+  {
+    "slug": "ctr-calculator",
+    "cat": "business",
+    "desc": "Click-through rate from impressions and clicks"
+  },
+  {
+    "slug": "curl-converter",
+    "cat": "developer",
+    "desc": "Turn a cURL command into fetch, Axios, Python, Go or PHP"
+  },
+  {
+    "slug": "curl-generator",
+    "cat": "developer",
+    "desc": "Build a cURL command from a request form"
+  },
+  {
+    "slug": "decrypt-file",
+    "cat": "security",
+    "desc": "Open a .enc file encrypted with Encrypt File"
+  },
+  {
+    "slug": "decrypt-text",
+    "cat": "security",
+    "desc": "Read a message encrypted with Encrypt Text"
+  },
+  {
+    "slug": "dtmf-generator",
+    "cat": "media",
+    "desc": "Telephone keypad tones for any number"
+  },
+  {
+    "slug": "duplicate-files",
+    "cat": "files",
+    "desc": "Find identical files by content hash"
+  },
+  {
+    "slug": "encrypt-file",
+    "cat": "security",
+    "desc": "Lock any file with a password (AES-256-GCM)"
+  },
+  {
+    "slug": "encrypt-text",
+    "cat": "security",
+    "desc": "Turn a message into password-protected Base64"
+  },
+  {
+    "slug": "exif-remover",
+    "cat": "security",
+    "desc": "Remove location and camera data from photos"
+  },
+  {
+    "slug": "exif-viewer",
+    "cat": "security",
+    "desc": "See exactly what your photos reveal"
+  },
+  {
+    "slug": "expense-report",
+    "cat": "business",
+    "desc": "Itemized expenses for reimbursement"
+  },
+  {
+    "slug": "extract-audio",
+    "cat": "media",
+    "desc": "Save a video’s soundtrack as WAV (trim and fade optional)"
+  },
+  {
+    "slug": "fetch-generator",
+    "cat": "developer",
+    "desc": "JavaScript fetch code for any request"
+  },
+  {
+    "slug": "file-compare",
+    "cat": "files",
+    "desc": "Check whether two files are byte-for-byte identical"
+  },
+  {
+    "slug": "file-hash",
+    "cat": "security",
+    "desc": "SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads"
+  },
+  {
+    "slug": "file-inspector",
+    "cat": "files",
+    "desc": "Type, signature, metadata and hex for any file"
+  },
+  {
+    "slug": "file-size-analyzer",
+    "cat": "files",
+    "desc": "See what takes up space in a folder"
+  },
+  {
+    "slug": "file-type-detector",
+    "cat": "files",
+    "desc": "Identify a file by its contents, not its name"
+  },
+  {
+    "slug": "folder-inspector",
+    "cat": "files",
+    "desc": "Count files by type across a dropped folder"
+  },
+  {
+    "slug": "font-inspector",
+    "cat": "design",
+    "desc": "Preview local font files and type specimens"
+  },
+  {
+    "slug": "font-pairing",
+    "cat": "design",
+    "desc": "Try heading and body font combinations"
+  },
+  {
+    "slug": "freelance-rate-calculator",
+    "cat": "business",
+    "desc": "Hourly and day rate from your income goal, costs and tax"
+  },
+  {
+    "slug": "frequency-sweep",
+    "cat": "media",
+    "desc": "A tone gliding from low to high, test speakers and hearing"
+  },
+  {
+    "slug": "gif-frames",
+    "cat": "media",
+    "desc": "Split an animated GIF into individual frames"
+  },
+  {
+    "slug": "gif-maker-media",
+    "cat": "media",
+    "desc": "Turn a set of images into an animated GIF"
+  },
+  {
+    "slug": "git-branch-name",
+    "cat": "developer",
+    "desc": "Clean branch names from a ticket and description"
+  },
+  {
+    "slug": "git-commands",
+    "cat": "developer",
+    "desc": "Everyday git commands, with undo recipes"
+  },
+  {
+    "slug": "github-url-parser",
+    "cat": "developer",
+    "desc": "Owner, repo, branch and path, plus raw, clone and ZIP links"
+  },
+  {
+    "slug": "gitignore-generator",
+    "cat": "developer",
+    "desc": "Combine templates for Node, Python, Go, Rust, Next.js, IDEs and OSes"
+  },
+  {
+    "slug": "glassmorphism-generator",
+    "cat": "design",
+    "desc": "Frosted-glass cards with backdrop blur"
+  },
+  {
+    "slug": "golden-ratio",
+    "cat": "design",
+    "desc": "Split a size by φ and build a golden type scale"
+  },
+  {
+    "slug": "gradient-generator",
+    "cat": "design",
+    "desc": "Linear, radial and conic CSS gradients"
+  },
+  {
+    "slug": "grid-calculator",
+    "cat": "design",
+    "desc": "Snap sizes to an 8-point (or any) grid"
+  },
+  {
+    "slug": "hashtag-formatter",
+    "cat": "social",
+    "desc": "Turn words into clean, unique #CamelCase hashtags"
+  },
+  {
+    "slug": "hex-viewer",
+    "cat": "files",
+    "desc": "Raw bytes of any file in hex and ASCII, with search and an inspector"
+  },
+  {
+    "slug": "html-playground",
+    "cat": "developer",
+    "desc": "Write code and see it run in a locked-down sandbox"
+  },
+  {
+    "slug": "http-client",
+    "cat": "developer",
+    "desc": "Send GET, POST, PUT, PATCH and DELETE requests from your browser"
+  },
+  {
+    "slug": "http-headers-reference",
+    "cat": "developer",
+    "desc": "What every common request and response header does"
+  },
+  {
+    "slug": "http-status",
+    "cat": "developer",
+    "desc": "Every status code with meaning and usage"
+  },
+  {
+    "slug": "httpie-generator",
+    "cat": "developer",
+    "desc": "HTTPie commands for any request"
+  },
+  {
+    "slug": "instagram-post-image",
+    "cat": "social",
+    "desc": "Square posts"
+  },
+  {
+    "slug": "instagram-story-image",
+    "cat": "social",
+    "desc": "Stories and Reels covers with safe areas"
+  },
+  {
+    "slug": "invoice-generator",
+    "cat": "business",
+    "desc": "Professional invoices with line items, tax and discounts, saved as PDF"
+  },
+  {
+    "slug": "invoice-hours",
+    "cat": "business",
+    "desc": "Turn hours × rate into an invoice"
+  },
+  {
+    "slug": "ip-converter",
+    "cat": "developer",
+    "desc": "IPv4 as integer, hex, binary and IPv4-mapped IPv6"
+  },
+  {
+    "slug": "ip-range-to-cidr",
+    "cat": "developer",
+    "desc": "The smallest set of CIDR blocks covering a range"
+  },
+  {
+    "slug": "ipv6-calculator",
+    "cat": "developer",
+    "desc": "Compress, expand and analyse IPv6 addresses and prefixes"
+  },
+  {
+    "slug": "javascript-playground",
+    "cat": "developer",
+    "desc": "Run JavaScript with a console, no network access"
+  },
+  {
+    "slug": "json-path",
+    "cat": "developer",
+    "desc": "Query JSON with $.store.book[*].title and filters"
+  },
+  {
+    "slug": "json-to-sql",
+    "cat": "developer",
+    "desc": "INSERT statements from an array of JSON objects"
+  },
+  {
+    "slug": "jwt-generator",
+    "cat": "developer",
+    "desc": "Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA"
+  },
+  {
+    "slug": "jwt-inspect",
+    "cat": "security",
+    "desc": "Check a JWT’s claims and expiry before using it"
+  },
+  {
+    "slug": "key-pair-generator",
+    "cat": "security",
+    "desc": "Ed25519, RSA and ECDSA keys as OpenSSH, PEM and JWK"
+  },
+  {
+    "slug": "keyboard-tester",
+    "cat": "developer",
+    "desc": "See key, code and modifiers for any keypress, plus app shortcuts"
+  },
+  {
+    "slug": "line-break-formatter",
+    "cat": "social",
+    "desc": "Keep blank lines in Instagram and LinkedIn posts"
+  },
+  {
+    "slug": "linkedin-banner-image",
+    "cat": "social",
+    "desc": "Profile background banner"
+  },
+  {
+    "slug": "linkedin-post-image",
+    "cat": "social",
+    "desc": "Feed images and article covers"
+  },
+  {
+    "slug": "markup-calculator",
+    "cat": "business",
+    "desc": "Selling price from cost and markup"
+  },
+  {
+    "slug": "mesh-gradient-generator",
+    "cat": "design",
+    "desc": "Soft, blended multi-color gradients"
+  },
+  {
+    "slug": "metronome",
+    "cat": "media",
+    "desc": "Accurate clicks with accents, 30–260 BPM"
+  },
+  {
+    "slug": "mock-csv",
+    "cat": "developer",
+    "desc": "Synthetic CSV datasets from a schema"
+  },
+  {
+    "slug": "mock-data-generator",
+    "cat": "developer",
+    "desc": "Synthetic users, orders and more, JSON, CSV, SQL or TypeScript"
+  },
+  {
+    "slug": "mock-json",
+    "cat": "developer",
+    "desc": "Synthetic JSON records from a schema"
+  },
+  {
+    "slug": "mute-video",
+    "cat": "media",
+    "desc": "A silent copy of your video"
+  },
+  {
+    "slug": "neo-brutalism-generator",
+    "cat": "design",
+    "desc": "Thick borders, hard shadows and tactile states"
+  },
+  {
+    "slug": "neumorphism-generator",
+    "cat": "design",
+    "desc": "Soft UI surfaces: flat, concave, convex, pressed"
+  },
+  {
+    "slug": "noise-generator",
+    "cat": "media",
+    "desc": "Noise for focus, sleep or acoustic testing"
+  },
+  {
+    "slug": "noise-texture-generator",
+    "cat": "design",
+    "desc": "Grainy textures as PNG"
+  },
+  {
+    "slug": "normalize-audio",
+    "cat": "media",
+    "desc": "Raise the level so the loudest peak hits a target"
+  },
+  {
+    "slug": "og-image-maker",
+    "cat": "social",
+    "desc": "Link-preview images for websites and blogs"
+  },
+  {
+    "slug": "packing-slip",
+    "cat": "business",
+    "desc": "Shipment contents without prices"
+  },
+  {
+    "slug": "palette-generator",
+    "cat": "design",
+    "desc": "Harmonies, shades, tints and full scales"
+  },
+  {
+    "slug": "pattern-generator",
+    "cat": "design",
+    "desc": "Dots, grids, stripes, waves, checks and geometric patterns"
+  },
+  {
+    "slug": "profile-picture-maker",
+    "cat": "social",
+    "desc": "Square or round avatars from any photo"
+  },
+  {
+    "slug": "profit-margin",
+    "cat": "business",
+    "desc": "Margin, markup and profit from cost and price"
+  },
+  {
+    "slug": "proforma-invoice",
+    "cat": "business",
+    "desc": "A preliminary invoice for quotes and customs"
+  },
+  {
+    "slug": "purchase-order",
+    "cat": "business",
+    "desc": "Purchase orders to send to suppliers"
+  },
+  {
+    "slug": "px-to-rem",
+    "cat": "design",
+    "desc": "Pixels to rem and em (and back) for any root size"
+  },
+  {
+    "slug": "quote-generator",
+    "cat": "business",
+    "desc": "Price quotes with validity dates"
+  },
+  {
+    "slug": "receipt-generator",
+    "cat": "business",
+    "desc": "Payment receipts as printable PDFs"
+  },
+  {
+    "slug": "regex-library",
+    "cat": "developer",
+    "desc": "Ready-made patterns for emails, URLs, dates and more"
+  },
+  {
+    "slug": "regex-splitter",
+    "cat": "developer",
+    "desc": "Split text on a regular expression"
+  },
+  {
+    "slug": "remove-silence",
+    "cat": "media",
+    "desc": "Cut long pauses and trim silent starts and ends"
+  },
+  {
+    "slug": "responsive-font-calculator",
+    "cat": "design",
+    "desc": "Font size that scales with the viewport, as clamp()"
+  },
+  {
+    "slug": "revenue-calculator",
+    "cat": "business",
+    "desc": "Revenue now and projected with monthly growth"
+  },
+  {
+    "slug": "reverse-audio",
+    "cat": "media",
+    "desc": "Play a recording backwards"
+  },
+  {
+    "slug": "roas-calculator",
+    "cat": "business",
+    "desc": "Return on ad spend"
+  },
+  {
+    "slug": "roi-calculator",
+    "cat": "business",
+    "desc": "Return on investment, with annualized return"
+  },
+  {
+    "slug": "rsa-key-generator",
+    "cat": "security",
+    "desc": "2048–4096-bit RSA keys in PEM (SPKI / PKCS#8)"
+  },
+  {
+    "slug": "salary-calculator",
+    "cat": "business",
+    "desc": "Convert between hourly, weekly, monthly and yearly pay"
+  },
+  {
+    "slug": "screen-recorder",
+    "cat": "media",
+    "desc": "Record your screen, a window or a tab, with mic and system audio"
+  },
+  {
+    "slug": "semver-calculator",
+    "cat": "developer",
+    "desc": "Parse, compare and bump versions; check npm ranges"
+  },
+  {
+    "slug": "semver-parser",
+    "cat": "developer",
+    "desc": "Major, minor, patch, pre-release and build parts"
+  },
+  {
+    "slug": "social-character-counter",
+    "cat": "social",
+    "desc": "Live limits for X, Instagram, LinkedIn, TikTok, YouTube, SEO and SMS"
+  },
+  {
+    "slug": "social-image-maker",
+    "cat": "social",
+    "desc": "Post images for every platform, photo, background, headline"
+  },
+  {
+    "slug": "social-image-resizer",
+    "cat": "social",
+    "desc": "Fit a photo to any platform size with safe areas"
+  },
+  {
+    "slug": "spacing-calculator",
+    "cat": "design",
+    "desc": "px ⇄ rem and spacing scales as CSS tokens"
+  },
+  {
+    "slug": "sql-in-clause",
+    "cat": "developer",
+    "desc": "Turn a list of values into IN (…)"
+  },
+  {
+    "slug": "sql-insert-generator",
+    "cat": "developer",
+    "desc": "Batch INSERTs for PostgreSQL, MySQL, SQLite and SQL Server"
+  },
+  {
+    "slug": "ssh-key-generator",
+    "cat": "security",
+    "desc": "id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub"
+  },
+  {
+    "slug": "stereo-to-mono",
+    "cat": "media",
+    "desc": "Mix to mono, duplicate to stereo, swap or extract channels"
+  },
+  {
+    "slug": "subnet-calculator",
+    "cat": "developer",
+    "desc": "Network, broadcast, host range and mask for any IPv4 CIDR"
+  },
+  {
+    "slug": "svg-inspector",
+    "cat": "design",
+    "desc": "viewBox, dimensions, elements and safety report"
+  },
+  {
+    "slug": "svg-optimizer",
+    "cat": "design",
+    "desc": "Minify SVG and strip editor metadata"
+  },
+  {
+    "slug": "svg-to-png",
+    "cat": "design",
+    "desc": "Rasterize SVG at any size"
+  },
+  {
+    "slug": "svg-tools",
+    "cat": "design",
+    "desc": "Preview and inspect SVG safely"
+  },
+  {
+    "slug": "text-redactor",
+    "cat": "security",
+    "desc": "Black out emails, phone numbers, cards and names"
+  },
+  {
+    "slug": "text-shadow-generator",
+    "cat": "design",
+    "desc": "Layered, 3D and neo-brutal text shadows"
+  },
+  {
+    "slug": "thread-splitter",
+    "cat": "social",
+    "desc": "Split long text into numbered posts for X, Threads, Bluesky or Mastodon"
+  },
+  {
+    "slug": "tone-generator",
+    "cat": "media",
+    "desc": "Sine, square, saw and triangle tones at any frequency"
+  },
+  {
+    "slug": "totp-generator",
+    "cat": "security",
+    "desc": "Live authenticator codes from a secret or otpauth:// link, plus setup QR codes"
+  },
+  {
+    "slug": "type-scale",
+    "cat": "design",
+    "desc": "Modular typographic scale as CSS"
+  },
+  {
+    "slug": "unicode-inspector",
+    "cat": "developer",
+    "desc": "Code point, UTF-8/16 bytes and type of every character"
+  },
+  {
+    "slug": "url-cleaner",
+    "cat": "developer",
+    "desc": "Strip utm_, fbclid, gclid and other tracking from links"
+  },
+  {
+    "slug": "user-agent",
+    "cat": "developer",
+    "desc": "Parse browser, engine, OS and device from a UA string"
+  },
+  {
+    "slug": "utm-builder",
+    "cat": "developer",
+    "desc": "Campaign URLs with utm_source, medium and campaign"
+  },
+  {
+    "slug": "utm-cleaner",
+    "cat": "developer",
+    "desc": "Remove UTM campaign parameters from a link"
+  },
+  {
+    "slug": "video-compress",
+    "cat": "media",
+    "desc": "Smaller video by lowering resolution and bitrate"
+  },
+  {
+    "slug": "video-converter",
+    "cat": "media",
+    "desc": "Re-encode a video to WebM or MP4, whatever this browser can encode"
+  },
+  {
+    "slug": "video-crop",
+    "cat": "media",
+    "desc": "Crop to 1:1, 9:16, 4:5 or 16:9"
+  },
+  {
+    "slug": "video-frames",
+    "cat": "media",
+    "desc": "Save frames at any time or interval as images"
+  },
+  {
+    "slug": "video-inspector",
+    "cat": "media",
+    "desc": "Duration, resolution and frame preview"
+  },
+  {
+    "slug": "video-resize",
+    "cat": "media",
+    "desc": "Scale a video down to any size"
+  },
+  {
+    "slug": "video-rotate",
+    "cat": "media",
+    "desc": "Turn a sideways video upright or mirror it"
+  },
+  {
+    "slug": "video-speed",
+    "cat": "media",
+    "desc": "Speed up or slow down a video (audio pitch is kept)"
+  },
+  {
+    "slug": "video-thumbnails",
+    "cat": "media",
+    "desc": "A grid of evenly spaced thumbnails from a video"
+  },
+  {
+    "slug": "video-to-gif",
+    "cat": "media",
+    "desc": "Turn a short clip into an animated GIF"
+  },
+  {
+    "slug": "video-trim",
+    "cat": "media",
+    "desc": "Cut a clip out of a video and save it (re-encoded in real time)"
+  },
+  {
+    "slug": "viewport-calculator",
+    "cat": "design",
+    "desc": "vw, vh, vmin and vmax to pixels"
+  },
+  {
+    "slug": "voice-recorder",
+    "cat": "media",
+    "desc": "Record audio from your microphone, save as WebM/M4A or WAV"
+  },
+  {
+    "slug": "webcam-photo",
+    "cat": "media",
+    "desc": "Take photos with your camera, with a countdown"
+  },
+  {
+    "slug": "webcam-recorder",
+    "cat": "media",
+    "desc": "Record video from your camera and microphone"
+  },
+  {
+    "slug": "x-header-image",
+    "cat": "social",
+    "desc": "Profile header with avatar overlap guide"
+  },
+  {
+    "slug": "x-post-image",
+    "cat": "social",
+    "desc": "In-feed images that don’t get cropped"
+  },
+  {
+    "slug": "youtube-banner-image",
+    "cat": "social",
+    "desc": "Channel art with the TV/desktop/mobile safe area"
+  },
+  {
+    "slug": "youtube-thumbnail-image",
+    "cat": "social",
+    "desc": "Bold thumbnails with big readable text"
+  },
+  {
+    "slug": "zip-browser",
+    "cat": "files",
+    "desc": "Look inside ZIP files without extracting"
+  },
+  {
+    "slug": "zip-create",
+    "cat": "files",
+    "desc": "Bundle files and folders into a ZIP"
+  },
+  {
+    "slug": "zip-tool",
+    "cat": "files",
+    "desc": "Browse a ZIP and extract selected files"
+  }
+]

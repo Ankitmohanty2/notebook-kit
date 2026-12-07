@@ -1,0 +1,52 @@
+import { textEntry, type ManifestEntry } from "../manifest-helpers";
+const TEST = "design/design.test.ts";
+
+export const DESIGN_MANIFEST: Record<string, ManifestEntry> = {
+  "background-generator": textEntry(TEST, "Wallpapers: mesh, gradients, noise and patterns at any size"),
+  "border-radius": textEntry(TEST, "Per-corner border-radius CSS"),
+  "clamp-generator": textEntry(TEST, "Fluid font sizes and spacing between two viewport widths"),
+  "color-blindness-simulator": textEntry(TEST, "See images and palettes as people with color vision deficiencies do"),
+  "color-tools": textEntry(TEST, "Pick and convert HEX, RGB, HSL, HSV and OKLCH", {
+    download: false,
+    steps: [
+      "Open Color Picker and enter a HEX value or use the eyedropper.",
+      "Drag hue, saturation, lightness and alpha sliders; formats update live.",
+      "Copy HEX, RGB, HSL, HSV, OKLCH or CSS variables, or explore harmonies and palettes.",
+    ],
+  }),
+  "contrast-checker": textEntry(TEST, "WCAG 2 contrast ratio for text and UI"),
+  "css-blob-generator": textEntry(TEST, "Organic blob shapes with pure border-radius"),
+  "css-button-generator": textEntry(TEST, "Solid, outline, soft and neo-brutal buttons with hover states"),
+  "css-noise-generator": textEntry(TEST, "Grain texture as a tiny inline SVG"),
+  "css-pattern-generator": textEntry(TEST, "Patterns you can copy as pure CSS backgrounds"),
+  "css-shadow": textEntry(TEST, "Layered CSS box-shadows with live preview"),
+  "font-inspector": textEntry(TEST, "Preview local font files and type specimens"),
+  "font-pairing": textEntry(TEST, "Try heading and body font combinations"),
+  "glassmorphism-generator": textEntry(TEST, "Frosted-glass cards with backdrop blur"),
+  "golden-ratio": textEntry(TEST, "Split a size by φ and build a golden type scale"),
+  "gradient-generator": textEntry(TEST, "Linear, radial and conic CSS gradients", {
+    download: true,
+    steps: [
+      "Pick Linear, Radial or Conic and set the angle.",
+      "Drag stops on the bar or edit HEX and position; add or remove stops.",
+      "Copy CSS or download a PNG at your chosen size; try presets or Random.",
+    ],
+  }),
+  "grid-calculator": textEntry(TEST, "Snap sizes to an 8-point (or any) grid"),
+  "mesh-gradient-generator": textEntry(TEST, "Soft, blended multi-color gradients"),
+  "neo-brutalism-generator": textEntry(TEST, "Thick borders, hard shadows and tactile states"),
+  "neumorphism-generator": textEntry(TEST, "Soft UI surfaces: flat, concave, convex, pressed"),
+  "noise-texture-generator": textEntry(TEST, "Grainy textures as PNG"),
+  "palette-generator": textEntry(TEST, "Harmonies, shades, tints and full scales"),
+  "pattern-generator": textEntry(TEST, "Dots, grids, stripes, waves, checks and geometric patterns"),
+  "px-to-rem": textEntry(TEST, "Pixels to rem and em (and back) for any root size"),
+  "responsive-font-calculator": textEntry(TEST, "Font size that scales with the viewport, as clamp()"),
+  "spacing-calculator": textEntry(TEST, "px ⇄ rem and spacing scales as CSS tokens"),
+  "svg-inspector": textEntry(TEST, "viewBox, dimensions, elements and safety report"),
+  "svg-optimizer": textEntry(TEST, "Minify SVG and strip editor metadata"),
+  "svg-to-png": textEntry(TEST, "Rasterize SVG at any size"),
+  "svg-tools": textEntry(TEST, "Preview and inspect SVG safely"),
+  "text-shadow-generator": textEntry(TEST, "Layered, 3D and neo-brutal text shadows"),
+  "type-scale": textEntry(TEST, "Modular typographic scale as CSS"),
+  "viewport-calculator": textEntry(TEST, "vw, vh, vmin and vmax to pixels"),
+};

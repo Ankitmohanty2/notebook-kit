@@ -1,0 +1,68 @@
+{
+  "startedAt": "2026-12-07T16:50:38.969Z",
+  "steps": [
+    {
+      "name": "jellykit-parity",
+      "ok": true,
+      "at": "2026-12-07T16:50:39.197Z",
+      "jelly": {
+        "jellyRoot": "D:\\my github project\\jellykitsite.github.io-main",
+        "generatedAt": "2026-12-07T16:50:39.165Z",
+        "jellyToolDirs": 548,
+        "catalogueSlugs": 546,
+        "loaderEntries": 546,
+        "onlyOnJellyExport": [
+          "latex-editor",
+          "scientific-calculator-pro"
+        ],
+        "onlyInCatalogueNotJellyFolders": [],
+        "catalogueToolsMissingLoader": [],
+        "loadersForMissingJellyFolder": []
+      }
+    },
+    {
+      "name": "eslint",
+      "ok": true,
+      "at": "2026-12-07T16:50:58.244Z"
+    },
+    {
+      "name": "next-build",
+      "ok": true,
+      "at": "2026-12-07T16:52:16.041Z"
+    },
+    {
+      "name": "vitest-unit",
+      "ok": true,
+      "at": "2026-12-07T16:52:33.059Z"
+    },
+    {
+      "name": "vitest-ui-mount",
+      "ok": true,
+      "at": "2026-12-07T16:52:47.995Z",
+      "vitestUi": {
+        "total": 546,
+        "renderFailures": [],
+        "missingShell": [],
+        "thinUi": []
+      }
+    },
+    {
+      "name": "static-stub-scan",
+      "ok": true,
+      "at": "2026-12-07T16:52:48.173Z",
+      "stat": {
+        "totalTools": 546,
+        "stubMarkersFound": 0,
+        "thinUi": []
+      }
+    },
+    {
+      "name": "playwright-browser-smoke",
+      "ok": true,
+      "at": "2026-12-07T16:52:48.173Z",
+      "skipped": true
+    }
+  ],
+  "pass": true,
+  "finishedAt": "2026-12-07T16:52:48.173Z"
+}
